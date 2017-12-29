@@ -20,5 +20,5 @@ Dell XPS 13 laptop unveiled in the year 2013, it is the dell’s first ultrabook
 
 Dell XPS 14 is the 14 inch HD WLED display model laptop with third generation of Intel i7 processor customization technical features. The laptop has a sleek anodized aluminum metal body outlook design with two revised version laptop models such as L401X and L421X.
 
-Dell XPS 15 comes with the 15.6 inch display 420M video card option. It has intel i7 customization process with four revised version laptop models such as L501X, 9530, 9559 and 9560.Click here to get more details about [**HP Showroom in chennai**](https://www.hp.dotcomstores.in/), [**Projector dealers in chennai**](https://www.dotcomstores.in/)i, Lenovo laptop showroom in Chennai and Acer laptop showroom in chennai to acquire the best laptops for you at affordable price rate.
+Dell XPS 15 comes with the 15.6 inch display 420M video card option. It has intel i7 customization process with four revised version laptop models such as L501X, 9530, 9559 and 9560.Click here to get more details about [**HP Showroom in chennai**](https://www.hp.dotcomstores.in/), [**Projector dealers in chennai**](https://www.dotcomstores.in/), Lenovo laptop showroom in Chennai and Acer laptop showroom in chennai to acquire the best laptops for you at affordable price rate.
 
